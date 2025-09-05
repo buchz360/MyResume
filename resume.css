@@ -1,0 +1,106 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header img {
+  width: 150px;
+  height: 200px;
+  border-radius: 8px;
+  border: 3px solid #444;
+}
+
+header h1 {
+  margin-top: 15px;
+  font-size: 2.2rem;
+  color: #222;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 0.95rem;
+}
+
+header a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+/* Section Titles */
+h2 {
+  margin: 25px 0 10px;
+  font-size: 1.5rem;
+  color: #444;
+  border-bottom: 2px solid #0077cc;
+  padding-bottom: 5px;
+}
+
+/* Subheadings */
+h3 {
+  margin-top: 15px;
+  color: #0077cc;
+}
+
+h4 {
+  margin-top: 8px;
+  color: #444;
+  font-style: italic;
+}
+
+/* Lists */
+ul {
+  margin: 10px 0 20px 20px;
+}
+
+ul li {
+  margin-bottom: 6px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Links */
+a {
+  color: #0077cc;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #005999;
+}
+
+/* Extra polish */
+section {
+  margin-bottom: 30px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
